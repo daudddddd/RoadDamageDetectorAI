@@ -1,0 +1,17 @@
+streamlit
+ultralytics
+tempfile
+os
+av
+pandas as pd
+datetime import datetime
+fpdf import FPDF
+streamlit_webrtc import webrtc_streamer, VideoTransformerBase
+cv2
+geopy.geocoders
+Nominatim
+folium
+streamlit_folium
+st_folium
+PIL
+numpy
